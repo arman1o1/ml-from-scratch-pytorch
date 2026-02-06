@@ -27,6 +27,7 @@ Given:
 - **Value** $V$: “what information do I take if I attend here?”
 
 Scaled dot-product attention:
+
 $$
 \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}\right)V
 $$

@@ -31,9 +31,11 @@ For large models, optimizer state dominates memory.
 ### LoRA (Low-Rank Adaptation)
 
 Instead of updating $W$ directly, LoRA learns a low-rank update:
+
 $$
 W' = W + \Delta W,\quad \Delta W = BA
 $$
+
 where:
 
 - $A \in \mathbb{R}^{r \times d_\text{in}}$

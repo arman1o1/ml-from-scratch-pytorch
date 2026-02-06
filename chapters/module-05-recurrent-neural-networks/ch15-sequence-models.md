@@ -21,6 +21,7 @@ Sequence models process ordered data: text, time series, audio, and more. Recurr
 ### Vanilla RNN update
 
 At time step $t$:
+
 $$
 h_t = \tanh(W_{xh}x_t + W_{hh}h_{t-1} + b)
 $$

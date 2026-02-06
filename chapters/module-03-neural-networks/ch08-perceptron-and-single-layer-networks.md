@@ -20,10 +20,13 @@ The perceptron is one of the earliest neural models: a linear decision rule that
 ### Perceptron model
 
 Compute a score:
+
 $$
 z = w^\top x + b
 $$
+
 Predict:
+
 $$
 \hat{y} = \mathbf{1}[z > 0]
 $$

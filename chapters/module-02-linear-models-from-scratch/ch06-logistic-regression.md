@@ -21,10 +21,13 @@ Logistic regression is a linear model for classification. It outputs a probabili
 ### Binary logistic regression
 
 Model:
+
 $$
 z = w^\top x + b \quad (\text{logit})
 $$
+
 Probability of class 1:
+
 $$
 p(y=1\mid x) = \sigma(z) = \frac{1}{1 + e^{-z}}
 $$

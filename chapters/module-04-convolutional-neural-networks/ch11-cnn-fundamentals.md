@@ -31,9 +31,11 @@ In deep learning libraries, “convolution” typically uses cross-correlation:
 - **Padding**: add zeros around borders so the kernel can cover edges.
 
 For input height $H$, kernel height $K$, padding $P$, stride $S$:
+
 $$
 H_{\text{out}} = \left\lfloor\frac{H + 2P - K}{S}\right\rfloor + 1
 $$
+
 (same formula for width).
 
 ### Pooling

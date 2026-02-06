@@ -31,6 +31,7 @@ Useful norms:
 
 Derivative: rate of change.
 Gradient: vector of partial derivatives:
+
 $$
 \nabla_x f(x) = \left[\frac{\partial f}{\partial x_1}, \dots, \frac{\partial f}{\partial x_d}\right]
 $$

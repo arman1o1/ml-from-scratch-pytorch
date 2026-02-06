@@ -21,10 +21,13 @@ Linear regression is the simplest supervised learning model: predict a real-valu
 ### Model (hypothesis)
 
 For a feature vector $x \in \mathbb{R}^d$:
+
 $$
 \hat{y} = w^\top x + b
 $$
+
 For a batch $X \in \mathbb{R}^{n \times d}$:
+
 $$
 \hat{y} = Xw + b
 $$
@@ -32,6 +35,7 @@ $$
 ### Loss (cost function)
 
 Mean Squared Error:
+
 $$
 \text{MSE} = \frac{1}{n}\sum_{i=1}^{n}(\hat{y}_i - y_i)^2
 $$
@@ -39,6 +43,7 @@ $$
 ### Optimization (gradient descent)
 
 Update parameters by moving opposite the gradient:
+
 $$
 w \leftarrow w - \eta \nabla_w \text{MSE}, \quad b \leftarrow b - \eta \nabla_b \text{MSE}
 $$

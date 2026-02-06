@@ -45,9 +45,11 @@ Mitigations: better init, normalization, residual connections, gradient clipping
 ### Skip connections (residual learning)
 
 Residual blocks learn a “delta”:
+
 $$
 y = x + f(x)
 $$
+
 This improves gradient flow and enables deeper networks.
 
 ## Worked Example (Residual MLP + BatchNorm + Dropout + clipping)

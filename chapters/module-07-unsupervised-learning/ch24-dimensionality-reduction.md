@@ -37,9 +37,11 @@ In practice, both are usually applied after PCA to ~50 dims first.
 ### Autoencoders
 
 Autoencoders learn an encoder $f$ and decoder $g$:
+
 $$
 z = f(x),\quad \hat{x} = g(z)
 $$
+
 They can learn nonlinear compressions but may overfit; regularization helps.
 
 ## Worked Example (PCA with SVD)

@@ -20,9 +20,11 @@ Diffusion models generate data by starting from noise and iteratively denoising.
 ### Forward process (noising)
 
 At each step $t$, add a little noise:
+
 $$
 x_t = \sqrt{\alpha_t} x_{t-1} + \sqrt{1-\alpha_t}\,\epsilon,\quad \epsilon \sim \mathcal{N}(0, I)
 $$
+
 where $\alpha_t = 1 - \beta_t$.
 
 ### Reverse process (denoising)
